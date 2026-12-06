@@ -25,6 +25,7 @@
       homeConfigurations.${username} = home-manager.lib.homeManagerConfiguration {
         pkgs = import nixpkgs {
           inherit system;
+          config.allowUnfreePredicate = pkg: nixpkgs.lib.getName pkg == "1password-cli";
         };
 
         modules = [
