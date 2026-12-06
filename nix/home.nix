@@ -20,6 +20,7 @@
     tmux
     iterm2
     gh
+    _1password-cli
     sheldon
     pnpm
     colordiff

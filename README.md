@@ -25,3 +25,7 @@ chmod +x install.sh
 ```sh
 nix run ~/.config/nix#home-manager -- switch --impure --flake ~/.config/nix#"$USER"
 ```
+
+## Documentation
+
+- [1Password CLI](docs/1password-cli.md)
